@@ -339,7 +339,7 @@ gedi::plot_embedding(model = gedi_model, embedding = "umap", color_by = "Sample"
     [CACHED] Using cached UMAP
 ```
 
-<img width="500" height="500" alt="output_27_1" src="https://github.com/user-attachments/assets/7b116881-f31c-4002-b268-653f33daba57" />
+<img width="400" height="400" alt="output_27_1" src="https://github.com/user-attachments/assets/7b116881-f31c-4002-b268-653f33daba57" />
 
     
 
@@ -370,7 +370,7 @@ gedi::plot_features(model = gedi_model,
 ```
 
     
-<img width="500" height="500" alt="output_29_1" src="https://github.com/user-attachments/assets/12ae10a1-7b93-4d10-b0db-0a0e60315cd0" />
+<img width="600" height="400" alt="output_29_1" src="https://github.com/user-attachments/assets/12ae10a1-7b93-4d10-b0db-0a0e60315cd0" />
 
     
 
@@ -507,14 +507,14 @@ pbmcsca <- RunUMAP(pbmcsca, dims = 1:30, reduction = "pca", reduction.name = "um
 DimPlot(pbmcsca, reduction = "umap.unintegrated", group.by = "Method")
 ```
 
-<img width="500" height="500" alt="output_35_0" src="https://github.com/user-attachments/assets/ad8bdc08-07d2-4174-9de3-a4a2e6aeafd7" />
+<img width="600" height="400" alt="output_35_0" src="https://github.com/user-attachments/assets/ad8bdc08-07d2-4174-9de3-a4a2e6aeafd7" />
 
 
 ```R
 DimPlot(pbmcsca, reduction = "umap.unintegrated", group.by = "orig.ident")
 ```
 
-<img width="500" height="500" alt="output_35_1" src="https://github.com/user-attachments/assets/224ec8f2-d10c-468d-8c1c-af3e881ba0a5" />
+<img width="600" height="400" alt="output_35_1" src="https://github.com/user-attachments/assets/224ec8f2-d10c-468d-8c1c-af3e881ba0a5" />
     
 
 
@@ -602,7 +602,8 @@ The `gedi_to_seurat()` function exports GEDI results into a Seurat object for do
 
 3. **Metadata**: All original Seurat metadata preserved
 
-**Important**: Embeddings are only added if they were computed before conversion (i.e., cached in the GEDI model). If not cached, we need to compute and add them manually after conversion."
+> [!IMPORTANT]
+Embeddings are only added if they were computed before conversion (i.e., cached in the GEDI model). If not cached, we need to compute and add them manually after conversion."
 
 
 ```R
@@ -623,162 +624,54 @@ pbmcsca_with_gedi <- gedi::gedi_to_seurat(model = gedi_model, project = "gedi", 
     [DONE] Factorized SVD computed: 2000 genes x 31021 cells x 5 factors
     [DONE] PCA coordinates computed: 31021 cells x 5 PCs
       Parameters: n_neighbors=15, min_dist=0.10, n_components=2
-
-
     15:50:58 UMAP embedding parameters a = 1.577 b = 0.8951
-    
     15:50:58 Read 31021 rows and found 5 numeric columns
-    
     15:50:58 Using Annoy for neighbor search, n_neighbors = 15
-    
     15:50:58 Building Annoy index with metric = euclidean, n_trees = 50
-    
-    0%   10   20   30   40   50   60   70   80   90   100%
-    
-    [----|----|----|----|----|----|----|----|----|----|
-    
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    *
-    |
-    
+    0%   10   20   30   40   50   60   70   80   90   100%  
+    [----|----|----|----|----|----|----|----|----|----|  
+    ***************************************************
+   
     15:51:00 Writing NN index file to temp file /tmp/RtmpsOSnhW/file2518595f3fe3ed
-    
     15:51:00 Searching Annoy index using 96 threads, search_k = 1500
-    
     15:51:00 Annoy recall = 100%
-    
     15:51:00 Commencing smooth kNN distance calibration using 96 threads
      with target n_neighbors = 15
-    
     15:51:01 Initializing from normalized Laplacian + noise (using RSpectra)
-    
     15:51:02 Commencing optimization for 200 epochs, with 551782 positive edges
-    
     15:51:02 Using rng type: pcg
-    
     15:51:09 Optimization finished
-    
-
-
     [DONE] UMAP embedding computed: 31021 cells x 2 dimensions
     [CACHED] Using cached PCA
-
-
     Converting GEDI model to Seurat object...
-    
       No original counts provided, using back-transformed imputed values...
-    
-
-
     Computing imputed Y (14 samples)
-    |                                                  | 0%|====                                              | 7%|=======                                           | 14%|===========                                       | 21%|==============                                    | 29%|==================                                | 36%|=====================                             | 43%|=========================                         | 50%|=============================                     | 57%|================================                  | 64%|====================================              | 71%|=======================================           | 79%|===========================================       | 86%|==============================================    | 93%|==================================================| 100%
+    |==================================================| 100%
     [DONE] Imputed Y computed: 2000 genes x 31021 cells
       logScale = TRUE, rowCentre = TRUE
-
-
       Creating Seurat object...
-    
       Adding imputed assay...
-    
-
-
     [CACHED] Using cached Imputed Y
-
-
       Adding projection assays...
-    
-
-
     Computing ZDB projection...
     [DONE] ZDB projection computed: 2000 genes x 31021 cells
     Computing DB projection...
     [DONE] DB projection computed: 5 factors x 31021 cells
-
-
       Adding UMAP embedding...
-    
-
-
     [CACHED] Using cached UMAP
-
-
       Adding PCA embedding...
-    
-
-
     [CACHED] Using cached PCA
-
-
     Seurat object created successfully!
-    
       Assays: gedi, imputed, ZDB, DB
-    
       Reductions: umap, pca
-    
-
-
 
 ```R
 # Check what reductions were added automatically
 names(pbmcsca_with_gedi@reductions)
 ```
-
-
-<style>
-.list-inline {list-style: none; margin:0; padding: 0}
-.list-inline>li {display: inline-block}
-.list-inline>li:not(:last-child)::after {content: "\00b7"; padding: 0 .5ex}
-</style>
-<ol class=list-inline><li>'umap'</li><li>'pca'</li></ol>
-
+```
+[1] "umap" "pca"
+```
 
 
 ### 7.4 Using Seurat Functions on GEDI-Integrated Data
@@ -809,20 +702,10 @@ if ("CellType" %in% colnames(pbmcsca_with_gedi@meta.data)) {
 
 
     
-![png](output_44_0.png)
-    
+<img width="600" height="400" alt="output_44_0" src="https://github.com/user-attachments/assets/852e0ff1-5c05-48b2-82ed-246a4e0c17f8" />
+<img width="600" height="400" alt="output_44_1" src="https://github.com/user-attachments/assets/85deb68d-4487-403a-8ba6-37d41d75df92" />
+<img width="600" height="400" alt="output_44_2" src="https://github.com/user-attachments/assets/c235c682-42af-472a-9748-13d9450ec272" />
 
-
-
-    
-![png](output_44_1.png)
-    
-
-
-
-    
-![png](output_44_2.png)
-    
 
 
 **Assessing integration quality:**
@@ -878,10 +761,3 @@ This notebook demonstrated GEDI's capabilities for single-cell data integration:
 - **Scalability**: Efficient C++ backend handles large datasets
 
 
-```R
-
-```
-
-<img width="1440" height="960" alt="output_44_0" src="https://github.com/user-attachments/assets/852e0ff1-5c05-48b2-82ed-246a4e0c17f8" />
-<img width="1440" height="960" alt="output_44_1" src="https://github.com/user-attachments/assets/85deb68d-4487-403a-8ba6-37d41d75df92" />
-<img width="1440" height="960" alt="output_44_2" src="https://github.com/user-attachments/assets/c235c682-42af-472a-9748-13d9450ec272" />
