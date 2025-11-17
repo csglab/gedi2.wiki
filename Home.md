@@ -1,6 +1,6 @@
 # GEDI
 
-<img src="https://github.com/user-attachments/assets/3e3c0a04-4607-4853-a3c7-0c83ba678e11" align="right" height="140"/>
+<img src="https://github.com/user-attachments/assets/3e3c0a04-4607-4853-a3c7-0c83ba678e11" align="right" height="240"/>
 
 [![R-CMD-check](https://github.com/Arshammik/gedi/workflows/R-CMD-check/badge.svg)](https://github.com/Arshammik/gedi/actions)
 [![test-coverage](https://github.com/Arshammik/gedi/workflows/test-coverage/badge.svg)](https://github.com/Arshammik/gedi/actions)
