@@ -45,14 +45,7 @@ GEDI (Gene Expression Decomposition and Integration) enables:
 install.packages("devtools")
 
 # Install gedi from GitHub
-devtools::install_github("Arshammik/gedi")
-```
-
-### Installing from Source
-
-```bash
-# Download the source package
-R CMD INSTALL gedi_2.0.0.tar.gz
+devtools::install_github("csglab/gedi2")
 ```
 
 ### System Dependencies
